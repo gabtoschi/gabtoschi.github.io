@@ -25,6 +25,11 @@ Mas o ano está chegando ao fim e é hora do meu já clássico **Played of the Y
 
 Este ano temos **25 (VINTE E CINCO!) títulos** na lista porque tinha muito o que falar! Você também pode ver as listas dos anos anteriores ([2020](/pt/blog/melhores-jogos-digitais-2020), [2021](/pt/blog/melhores-jogos-digitais-2021), [2022](/pt/blog/melhores-jogos-digitais-2022)). Vamos começar!
 
+{% iconText 'favorite' %}
+  Meu muito obrigado ao grande amigo [André Felipe](https://www.behance.net/andrefelipedsgn) pelo logo do Super POTY!
+{% endiconText %}
+<br />
+
 # 25) subpar pool
 _PC/Switch/Android/iOS, grapefrukt games, 2023_
 

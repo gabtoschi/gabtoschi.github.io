@@ -23,6 +23,11 @@ This year is not different, so welcome to the **POTY 2022 - the Played of the Ye
 
 This is my list of **the best games I played this year**. It doesn't matter if the title was launched decades ago: if i'm discovering it for the first time now, it counts. You can see the POTYs from [2020](/blog/best-digital-games-2020) and [2021](/blog/best-digital-games-2021) too, but let's go for the 2022 list!
 
+{% iconText 'favorite' %}
+  A great thanks to my friend [André Felipe](https://www.behance.net/andrefelipedsgn) for the "Super POTY" logo!
+{% endiconText %}
+<br />
+
 # 20) Rhythm Tengoku / Rhythm Heaven Silver
 _Game Boy Advance, Nintendo, 2006_
 

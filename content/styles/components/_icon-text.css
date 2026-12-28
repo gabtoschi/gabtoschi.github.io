@@ -5,7 +5,7 @@
   display: flex;
   padding: 12px 0px;
 
-  * {
+  .icon, .content {
     padding: 20px;
   }
 
@@ -20,10 +20,11 @@
     border-radius: var(--radius) 0px 0px var(--radius);
   }
 
-  :last-child {
+  .content {
     display: flex;
     align-items: center;
     justify-content: flex-start;
+    flex-grow: 0;
 
     margin: 0;
     background-color: var(--yellow-bg1);

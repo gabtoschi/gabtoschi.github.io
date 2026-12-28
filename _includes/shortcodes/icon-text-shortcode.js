@@ -6,7 +6,7 @@ export default async function(ctx, cfg, content, icon) {
   return removeHtmlWhitespace(`
     <div class="icon-text">
       <span class="icon">${icon}</span>
-      ${rendered}
+      <span class="content">${rendered}</span>
     </div>
   `);
 }

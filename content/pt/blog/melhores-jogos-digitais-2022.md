@@ -23,6 +23,11 @@ Este ano não é diferente, então seja bem vindo ao **POTY 2022 — o Played of
 
 Esta é a minha lista dos **melhores jogos que joguei este ano**. Não importa se o título foi lançado há décadas: se estou descobrindo-o pela primeira vez agora, conta. Você pode ver os POTYs de [2020](/pt/blog/melhores-jogos-digitais-2020) e [2021](/pt/blog/melhores-jogos-digitais-2021) também, mas vamos para a lista de 2022!
 
+{% iconText 'favorite' %}
+  Meu muito obrigado ao grande amigo [André Felipe](https://www.behance.net/andrefelipedsgn) pelo logo do Super POTY!
+{% endiconText %}
+<br />
+
 # 20) Rhythm Tengoku / Rhythm Heaven Silver
 _Game Boy Advance, Nintendo, 2006_
 

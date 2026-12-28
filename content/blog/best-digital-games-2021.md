@@ -21,6 +21,11 @@ In a world where time has no meaning, I even **played a lot of video games**! 20
 
 But the year ended and with more hope to a better future, we also have my most anticipated award: welcome to **POTY 2021, the Played of the Year!** This is my end-of-the-year list of **the best games I played this year**. It doesn't matter if the title was launched decades ago: if i'm discovering it for the first time now, it counts. You can see the [2020 edition](/blog/best-digital-games-2020) too, but let's go for the 2021 list!
 
+{% iconText 'favorite' %}
+  A great thanks to my friend [André Felipe](https://www.behance.net/andrefelipedsgn) for the "Super POTY" logo!
+{% endiconText %}
+<br />
+
 # 20) Sally’s Law
 _PC/iOS/Android, Nanali Studios, 2016_
 

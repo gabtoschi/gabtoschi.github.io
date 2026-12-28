@@ -23,6 +23,11 @@ I never was a person able to play all the new games that were launched every day
 
 So, this is, officially, my first **POTY** — the **Played of the Year**! I did some lists in the past, but now I have a ranking of **the best 20 digital games that I played in 2020**. There were not launched in 2020, but I played them for the first time this year, and that's how it counts in my heart. My pal Geoff can have his trophies, because now I have my own to give. Let's start!
 
+{% iconText 'favorite' %}
+  A great thanks to my friend [André Felipe](https://www.behance.net/andrefelipedsgn) for the "Super POTY" logo!
+{% endiconText %}
+<br />
+
 # 20) Banjo-Kazooie: Grunty's Revenge
 *Game Boy Advance, 2003, Rare, THQ*
 

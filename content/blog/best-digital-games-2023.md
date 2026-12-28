@@ -24,6 +24,11 @@ But the year is coming to an end, and it's time to my already classic **Played o
 
 This year we have **25 (TWENTY-FIVE!) titles** in the list because I had a lot to talk about! You can also see the lists from past years ([2020](/blog/best-digital-games-2020), [2021](/blog/best-digital-games-2021), [2022](/blog/best-digital-games-2022)). Let's start!
 
+{% iconText 'favorite' %}
+  A great thanks to my friend [André Felipe](https://www.behance.net/andrefelipedsgn) for the "Super POTY" logo!
+{% endiconText %}
+<br />
+
 # 25) subpar pool
 _PC/Switch/Android/iOS, grapefrukt games, 2023_
 
