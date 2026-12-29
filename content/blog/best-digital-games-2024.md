@@ -32,7 +32,7 @@ _Multiplatform, Happy Brocoli Games, 2024_
 There isn't a lot of gameplay on [**Duck Detective: The Secret Salami**](https://www.happybroccoligames.com/), but the story, characters, dubbing and humor made the night I played a very good one. Having BDG (from Polygon and now Dropout fame) to voice a creepy fan alligator is always the right choice. On a discount, it's probably a great way to experience it and looks promising as a series too! *(note from the future: I loved Duck Detective 2 and it made the POTY 2025 too!).*
 
 # 19) Super Mario RPG (Remake)
-_Nintendo Switch, ArtePiazza, Nintendo, 2023_
+_Nintendo Switch, ArtePiazza/Nintendo, 2023_
 
 ![Super Mario RPG (Remake)](/assets/posts/best-digital-games-2024/19.jpg)
 
